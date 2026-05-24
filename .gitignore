@@ -1,0 +1,14 @@
+# Local config / secrets
+config/db.local.php
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test brief (not part of code)
+*.pdf
